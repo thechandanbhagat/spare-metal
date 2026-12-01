@@ -1,0 +1,45 @@
+name: SpareMetal phone CI
+
+# @group Configuration : Only a push to private main deploys. Manual runs check the authenticated connection.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  phone:
+    if: github.event.repository.private && github.ref == 'refs/heads/main' && !github.event.deleted
+    runs-on: [self-hosted, "${{ vars.SPAREMETAL_RUNNER_LABEL }}"]
+    timeout-minutes: 30
+    env:
+      SPAREMETAL_APP_ID: ${{ vars.SPAREMETAL_APP_ID }}
+      SPAREMETAL_CONTROLLER_PORT: ${{ vars.SPAREMETAL_CONTROLLER_PORT }}
+    steps:
+      - name: Check out the triggering commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Set up Node.js for the runner
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install and test the application
+        if: github.event_name == 'push'
+        env:
+          SPAREMETAL_APP_DIR: ${{ vars.SPAREMETAL_APP_DIR }}
+        run: node scripts/ci.js test
+      - name: Check authenticated controller connectivity
+        if: success()
+        env:
+          SPAREMETAL_TOKEN: ${{ secrets.SPAREMETAL_TOKEN }}
+        run: node scripts/ci.js smoke
+      - name: Deploy the tested commit
+        if: success() && github.event_name == 'push'
+        env:
+          SPAREMETAL_TOKEN: ${{ secrets.SPAREMETAL_TOKEN }}
+        run: node scripts/ci.js deploy

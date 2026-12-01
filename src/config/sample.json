@@ -1,0 +1,17 @@
+{
+  "id": "sample",
+  "repo": "../../../sample-source",
+  "branch": "main",
+  "appDir": "sample-app",
+  "entry": "src/index.js",
+  "ports": [7101, 7102],
+  "listenHost": "0.0.0.0",
+  "listenPort": 8080,
+  "controllerPort": 7070,
+  "stateDir": "../../../sparemetal-state",
+  "build": false,
+  "buildTimeoutMs": 120000,
+  "healthTimeoutMs": 5000,
+  "drainMs": 1000,
+  "nginx": "nginx"
+}

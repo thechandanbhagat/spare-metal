@@ -1,0 +1,950 @@
+{
+  "css": [
+    {
+      "functionality": "configuration > theme",
+      "description": "Local type and a high-contrast control surface",
+      "filePath": "public/dashboard.css",
+      "lineNumbers": "1-33"
+    },
+    {
+      "functionality": "components > navigation",
+      "description": "Reach the release, tunnel and history directly",
+      "filePath": "public/dashboard.css",
+      "lineNumbers": "35-58"
+    },
+    {
+      "functionality": "components > route",
+      "description": "Display the current path to the site and the exact active revision",
+      "filePath": "public/dashboard.css",
+      "lineNumbers": "60-89"
+    },
+    {
+      "functionality": "components > operations",
+      "description": "Present release facts and the tunnel controls as independent panels",
+      "filePath": "public/dashboard.css",
+      "lineNumbers": "91-136"
+    },
+    {
+      "functionality": "components > history",
+      "description": "Retain commit history and expand individual diagnostics on demand",
+      "filePath": "public/dashboard.css",
+      "lineNumbers": "138-163"
+    },
+    {
+      "functionality": "components > responsive",
+      "description": "Prioritize site access and the connector at handset sizes",
+      "filePath": "public/dashboard.css",
+      "lineNumbers": "165-213"
+    }
+  ],
+  "yml": [
+    {
+      "functionality": "configuration",
+      "description": "Only a push to private main deploys. Manual runs check the authenticated connection.",
+      "filePath": ".github/workflows/sparemetal.yml",
+      "lineNumbers": "3-7"
+    }
+  ],
+  "js": [
+    {
+      "functionality": "validation > build",
+      "description": "Check every shipped JavaScript module with the running Node executable",
+      "filePath": "scripts/build.js",
+      "lineNumbers": "4-15"
+    },
+    {
+      "functionality": "validation",
+      "description": "Bind a CI delivery to the commit and run attempt assigned by GitHub",
+      "filePath": "scripts/ci.js",
+      "lineNumbers": "8-17"
+    },
+    {
+      "functionality": "validation > checkout",
+      "description": "Resolve the registered test directory and npm manifests inside the checked-out repository",
+      "filePath": "scripts/ci.js",
+      "lineNumbers": "18-37"
+    },
+    {
+      "functionality": "businesslogic > tests",
+      "description": "Run the selected application's locked install and tests in the runner checkout",
+      "filePath": "scripts/ci.js",
+      "lineNumbers": "38-51"
+    },
+    {
+      "functionality": "apiendpoints > controller",
+      "description": "Share one deadline across idempotent submission and authenticated polling",
+      "filePath": "scripts/ci.js",
+      "lineNumbers": "52-62"
+    },
+    {
+      "functionality": "businesslogic > smoke",
+      "description": "Authenticate and verify that the expected app is registered",
+      "filePath": "scripts/ci.js",
+      "lineNumbers": "99-105"
+    },
+    {
+      "functionality": "businesslogic > deployment",
+      "description": "Verify the identity of every record before reporting the outcome",
+      "filePath": "scripts/ci.js",
+      "lineNumbers": "106-110"
+    },
+    {
+      "functionality": "errorhandling",
+      "description": "Keep credentials and raw HTTP error bodies out of workflow logs",
+      "filePath": "scripts/ci.js",
+      "lineNumbers": "134-141"
+    },
+    {
+      "functionality": "unittests > installation",
+      "description": "Serve allowlisted public assets from the controller's Termux install path",
+      "filePath": "tests/unit/dashboard-assets.test.js",
+      "lineNumbers": "9-44"
+    },
+    {
+      "functionality": "constants",
+      "description": "The verified public GitHub host key ships separately from the repository's private deploy key",
+      "filePath": "termux/setup.js",
+      "lineNumbers": "12-15"
+    },
+    {
+      "functionality": "validation > registry",
+      "description": "Use a trusted GitHub repository and a concrete LAN address for the dashboard",
+      "filePath": "termux/setup.js",
+      "lineNumbers": "16-58"
+    },
+    {
+      "functionality": "validation > lifecycle",
+      "description": "Recognize only a supervised listener matching the expected HTTP contract",
+      "filePath": "termux/setup.js",
+      "lineNumbers": "104-141"
+    },
+    {
+      "functionality": "apiendpoints > cli",
+      "description": "Provision, inspect and operate the durable phone-side services",
+      "filePath": "termux/setup.js",
+      "lineNumbers": "142-184"
+    },
+    {
+      "functionality": "configuration > services",
+      "description": "Write run scripts atomically with literal paths and owner-private permissions",
+      "filePath": "termux/services.js",
+      "lineNumbers": "7-62"
+    },
+    {
+      "functionality": "businesslogic > installation",
+      "description": "Install the controller independently of deployments in an immutable version",
+      "filePath": "termux/services.js",
+      "lineNumbers": "63-100"
+    },
+    {
+      "functionality": "businesslogic > lifecycle",
+      "description": "Activate the Termux-owned runsvdir and control only this installation",
+      "filePath": "termux/services.js",
+      "lineNumbers": "101-129"
+    },
+    {
+      "functionality": "configuration",
+      "description": "Resolve the one handset installation and run commands with a bounded environment",
+      "filePath": "termux/preflight.js",
+      "lineNumbers": "8-32"
+    },
+    {
+      "functionality": "validation > platform",
+      "description": "Verify the Android ABI, supported LTS runtime and an actual SQLite transaction",
+      "filePath": "termux/preflight.js",
+      "lineNumbers": "35-45"
+    },
+    {
+      "functionality": "validation > storage",
+      "description": "Check paths and permissions before generating or reading any credential",
+      "filePath": "termux/preflight.js",
+      "lineNumbers": "69-73"
+    },
+    {
+      "functionality": "validation > networking",
+      "description": "Probe the exact bind addresses and recognize already supervised listeners",
+      "filePath": "termux/preflight.js",
+      "lineNumbers": "129-152"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Record runtime effects alongside real in-memory SQLite transactions",
+      "filePath": "tests/unit/deployments.test.js",
+      "lineNumbers": "6-44"
+    },
+    {
+      "functionality": "unittests",
+      "description": "Exercise release ordering, delivery replay and candidate preparation",
+      "filePath": "tests/unit/deployments.test.js",
+      "lineNumbers": "45-89"
+    },
+    {
+      "functionality": "edgecases > reconciliation",
+      "description": "Force interruptions on both sides of the routing transaction",
+      "filePath": "tests/unit/deployments.test.js",
+      "lineNumbers": "90-153"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Render the actual phone dashboard over HTTP with a real SQLite history",
+      "filePath": "tests/unit/dashboard.test.js",
+      "lineNumbers": "9-24"
+    },
+    {
+      "functionality": "unittests > status",
+      "description": "Protect the management API and present the last verified release during a failure",
+      "filePath": "tests/unit/dashboard.test.js",
+      "lineNumbers": "25-55"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Fixed app registration and sample API inputs",
+      "filePath": "tests/unit/http.test.js",
+      "lineNumbers": "8-15"
+    },
+    {
+      "functionality": "testhelpers",
+      "description": "Serve the real router on a fresh loopback port for each test",
+      "filePath": "tests/unit/http.test.js",
+      "lineNumbers": "16-41"
+    },
+    {
+      "functionality": "unittests > management",
+      "description": "Submit and inspect registered app operations",
+      "filePath": "tests/unit/http.test.js",
+      "lineNumbers": "53-90"
+    },
+    {
+      "functionality": "edgecases > validation",
+      "description": "Reject invalid and unregistered deployment inputs",
+      "filePath": "tests/unit/http.test.js",
+      "lineNumbers": "118-149"
+    },
+    {
+      "functionality": "unittests > readiness",
+      "description": "Health reports whether the controller can serve requests",
+      "filePath": "tests/unit/http.test.js",
+      "lineNumbers": "150-157"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Use a private temporary home with local substitutes for the remote account and connector",
+      "filePath": "tests/unit/named-tunnels.test.js",
+      "lineNumbers": "9-32"
+    },
+    {
+      "functionality": "unittests",
+      "description": "The owner opts in without publishing, and the dashboard exposes only non-secret status",
+      "filePath": "tests/unit/named-tunnels.test.js",
+      "lineNumbers": "33-73"
+    },
+    {
+      "functionality": "edgecases",
+      "description": "Refuse unsafe names, invalid zones and changes which cannot safely reach the public site",
+      "filePath": "tests/unit/named-tunnels.test.js",
+      "lineNumbers": "74-91"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Run a simulated executable and a read-only zone API inside a disposable profile",
+      "filePath": "tests/unit/tunnel-provider.test.js",
+      "lineNumbers": "9-103"
+    },
+    {
+      "functionality": "unittests > provisioning",
+      "description": "Use the supported CLI contract and resume partial requests safely",
+      "filePath": "tests/unit/tunnel-provider.test.js",
+      "lineNumbers": "104-159"
+    },
+    {
+      "functionality": "edgecases > ownership",
+      "description": "Reject foreign zones, remote name collisions and unsafe local credentials",
+      "filePath": "tests/unit/tunnel-provider.test.js",
+      "lineNumbers": "162-218"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Exercise a real loopback browser interface with an isolated tunnel owner",
+      "filePath": "tests/unit/tunnel-dashboard.test.js",
+      "lineNumbers": "9-43"
+    },
+    {
+      "functionality": "unittests > controls",
+      "description": "Show setup guidance or a single action matching the local connector",
+      "filePath": "tests/unit/tunnel-dashboard.test.js",
+      "lineNumbers": "53-67"
+    },
+    {
+      "functionality": "edgecases > feedback",
+      "description": "An unsuccessful change and a currently serving tunnel are different observations",
+      "filePath": "tests/unit/tunnel-dashboard.test.js",
+      "lineNumbers": "125-141"
+    },
+    {
+      "functionality": "edgecases > origin",
+      "description": "Bind each mutation to its exact HTTP loopback browser origin",
+      "filePath": "tests/unit/tunnel-dashboard.test.js",
+      "lineNumbers": "142-168"
+    },
+    {
+      "functionality": "edgecases > requests",
+      "description": "Reject invalid input, credentials and unsafe methods before changing the tunnel",
+      "filePath": "tests/unit/tunnel-dashboard.test.js",
+      "lineNumbers": "169-220"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Keep keys, state and runit files in a fresh home",
+      "filePath": "tests/unit/termux.test.js",
+      "lineNumbers": "12-18"
+    },
+    {
+      "functionality": "unittests > platform",
+      "description": "Reject unsupported runtimes before installing a controller",
+      "filePath": "tests/unit/termux.test.js",
+      "lineNumbers": "19-26"
+    },
+    {
+      "functionality": "edgecases > credentials",
+      "description": "Preserve existing secrets and refuse unsafe storage",
+      "filePath": "tests/unit/termux.test.js",
+      "lineNumbers": "46-63"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Use a disposable operator registry with no real GitHub key",
+      "filePath": "tests/unit/source-ssh.test.js",
+      "lineNumbers": "11-20"
+    },
+    {
+      "functionality": "unittests > gitconfiguration",
+      "description": "Use private per-command SSH settings and preserve local repositories",
+      "filePath": "tests/unit/source-ssh.test.js",
+      "lineNumbers": "21-38"
+    },
+    {
+      "functionality": "unittests > commands",
+      "description": "Limit process permissions and diagnostic exposure",
+      "filePath": "tests/unit/runtime.test.js",
+      "lineNumbers": "16-27"
+    },
+    {
+      "functionality": "edgecases > recovery",
+      "description": "An interrupted controller cancels its outstanding preparation group",
+      "filePath": "tests/unit/runtime.test.js",
+      "lineNumbers": "31-64"
+    },
+    {
+      "functionality": "unittests > source",
+      "description": "Build a commit, distinguish older objects and collect only unretained checkouts",
+      "filePath": "tests/unit/runtime.test.js",
+      "lineNumbers": "65-109"
+    },
+    {
+      "functionality": "edgecases > health",
+      "description": "Require the exact SHA and bounded valid JSON from a fresh connection",
+      "filePath": "tests/unit/runtime.test.js",
+      "lineNumbers": "110-143"
+    },
+    {
+      "functionality": "unittests > recovery",
+      "description": "Detect a detached release across crash windows and reject recycled PIDs",
+      "filePath": "tests/unit/runtime.test.js",
+      "lineNumbers": "144-168"
+    },
+    {
+      "functionality": "unittests > services",
+      "description": "Keep the two slots disabled until a verified operation selects them",
+      "filePath": "tests/unit/runit.test.js",
+      "lineNumbers": "8-24"
+    },
+    {
+      "functionality": "edgecases > ownership",
+      "description": "An existing foreign service stays under its operator's control",
+      "filePath": "tests/unit/runit.test.js",
+      "lineNumbers": "25-34"
+    },
+    {
+      "functionality": "testhelpers",
+      "description": "Commit a real candidate whose direct or proxied health behaviour can fail",
+      "filePath": "tests/integration/deployment.test.js",
+      "lineNumbers": "8-42"
+    },
+    {
+      "functionality": "integrationtests > deployment",
+      "description": "Exercise real Git, npm, SQLite, Node and Nginx on Linux",
+      "filePath": "tests/integration/deployment.test.js",
+      "lineNumbers": "43-58"
+    },
+    {
+      "functionality": "integrationtests > healthfailure",
+      "description": "Observe both real application processes simultaneously",
+      "filePath": "tests/integration/deployment.test.js",
+      "lineNumbers": "59-87"
+    },
+    {
+      "functionality": "edgecases > startup",
+      "description": "Confirm the entry point ran and exited before opening a listener",
+      "filePath": "tests/integration/deployment.test.js",
+      "lineNumbers": "88-105"
+    },
+    {
+      "functionality": "integrationtests > deliveryordering",
+      "description": "Accept a healthy successor and reject stale deliveries",
+      "filePath": "tests/integration/deployment.test.js",
+      "lineNumbers": "106-119"
+    },
+    {
+      "functionality": "integrationtests > rollback",
+      "description": "Restore the retained release and its persistent application data",
+      "filePath": "tests/integration/deployment.test.js",
+      "lineNumbers": "120-127"
+    },
+    {
+      "functionality": "edgecases > verification",
+      "description": "Pass direct probing, then fail only behind the real proxy",
+      "filePath": "tests/integration/deployment.test.js",
+      "lineNumbers": "128-142"
+    },
+    {
+      "functionality": "edgecases > restart",
+      "description": "Kill the controller after a real reload while public verification is pending",
+      "filePath": "tests/integration/deployment.test.js",
+      "lineNumbers": "143-167"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Use the actual CI client and a runner checkout separate from the deployment source",
+      "filePath": "tests/integration/ci.test.js",
+      "lineNumbers": "15-43"
+    },
+    {
+      "functionality": "integrationtests > phoneci",
+      "description": "A manual smoke creates no deployment and only a passing push reaches Nginx",
+      "filePath": "tests/integration/ci.test.js",
+      "lineNumbers": "44-63"
+    },
+    {
+      "functionality": "integrationtests > checkout",
+      "description": "Run actual npm commands for root and nested packages with lockfiles",
+      "filePath": "tests/integration/ci.test.js",
+      "lineNumbers": "93-134"
+    },
+    {
+      "functionality": "testhelpers > http",
+      "description": "Exercise wire errors and deadline handling against a live loopback socket",
+      "filePath": "tests/integration/ci.test.js",
+      "lineNumbers": "135-157"
+    },
+    {
+      "functionality": "edgecases > delivery",
+      "description": "Retry the same delivery, recognize skips and redact terminal failures",
+      "filePath": "tests/integration/ci.test.js",
+      "lineNumbers": "158-168"
+    },
+    {
+      "functionality": "testhelpers",
+      "description": "Start independent upstreams and open real client connections through Nginx",
+      "filePath": "tests/integration/nginx-handoff.test.js",
+      "lineNumbers": "10-37"
+    },
+    {
+      "functionality": "testhelpers > android",
+      "description": "Simulate ARM64's 32-byte default before delegating to real Linux Nginx",
+      "filePath": "tests/integration/nginx-handoff.test.js",
+      "lineNumbers": "38-43"
+    },
+    {
+      "functionality": "integrationtests > android",
+      "description": "Both legacy layouts can recover the offline listener with the handset's hash limit",
+      "filePath": "tests/integration/nginx-handoff.test.js",
+      "lineNumbers": "52-80"
+    },
+    {
+      "functionality": "integrationtests > recovery",
+      "description": "Upgrade an old config in place and observe listener retirement separately from active requests",
+      "filePath": "tests/integration/nginx-handoff.test.js",
+      "lineNumbers": "81-116"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Resolve the project and allocate a distinct port for each listener",
+      "filePath": "tests/integration/fixture.js",
+      "lineNumbers": "12-32"
+    },
+    {
+      "functionality": "testhelpers",
+      "description": "Make fresh, bounded HTTP requests and wait for observable conditions",
+      "filePath": "tests/integration/fixture.js",
+      "lineNumbers": "33-39"
+    },
+    {
+      "functionality": "testsetup > repository",
+      "description": "Build a private local Git source with the sample's actual lockfile",
+      "filePath": "tests/integration/fixture.js",
+      "lineNumbers": "52-79"
+    },
+    {
+      "functionality": "testhelpers > lifecycle",
+      "description": "Start, restart and tear down only services owned by this fixture",
+      "filePath": "tests/integration/fixture.js",
+      "lineNumbers": "80-130"
+    },
+    {
+      "functionality": "testhelpers > deployments",
+      "description": "Submit through the external API and poll durable records",
+      "filePath": "tests/integration/fixture.js",
+      "lineNumbers": "131-169"
+    },
+    {
+      "functionality": "testhelpers",
+      "description": "Invoke the public CLI from a second configuration on an unused management port",
+      "filePath": "tests/integration/ownership.test.js",
+      "lineNumbers": "12-27"
+    },
+    {
+      "functionality": "integrationtests > ownership",
+      "description": "Only one controller can change a state directory, including during stop",
+      "filePath": "tests/integration/ownership.test.js",
+      "lineNumbers": "28-69"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Use a real isolated runsvdir without changing system services",
+      "filePath": "tests/integration/runit.test.js",
+      "lineNumbers": "11-33"
+    },
+    {
+      "functionality": "integrationtests > deployments",
+      "description": "Each update uses the other named service",
+      "filePath": "tests/integration/runit.test.js",
+      "lineNumbers": "52-71"
+    },
+    {
+      "functionality": "edgecases > supervision",
+      "description": "Crash the real release and foreground Nginx master independently of CI",
+      "filePath": "tests/integration/runit.test.js",
+      "lineNumbers": "72-82"
+    },
+    {
+      "functionality": "integrationtests > privatesource",
+      "description": "Drive the actual tip lookup, clone, install and build without network access",
+      "filePath": "tests/integration/source-ssh.test.js",
+      "lineNumbers": "9-34"
+    },
+    {
+      "functionality": "testsetup > repository",
+      "description": "A dependency-free project generates its entry only after checking its environment",
+      "filePath": "tests/integration/source-ssh.test.js",
+      "lineNumbers": "35-57"
+    },
+    {
+      "functionality": "testsetup > transport",
+      "description": "Capture only SSH arguments and forward the read-only Git protocol to the local bare repo",
+      "filePath": "tests/integration/source-ssh.test.js",
+      "lineNumbers": "58-91"
+    },
+    {
+      "functionality": "configuration > management",
+      "description": "Reserve the loopback listener before managing durable processes or SQLite",
+      "filePath": "src/index.js",
+      "lineNumbers": "15-25"
+    },
+    {
+      "functionality": "businesslogic > rollback",
+      "description": "Request an authenticated rollback and wait for the recorded outcome",
+      "filePath": "src/index.js",
+      "lineNumbers": "26-37"
+    },
+    {
+      "functionality": "configuration > startup",
+      "description": "Initialize the controller or explicitly stop the dedicated services",
+      "filePath": "src/index.js",
+      "lineNumbers": "53-75"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Exercise a private runsvdir without opening a Cloudflare connection",
+      "filePath": "tests/integration/tunnel-connector.test.js",
+      "lineNumbers": "12-36"
+    },
+    {
+      "functionality": "edgecases",
+      "description": "Reject invalid, foreign and non-private profiles before installing or enabling a service",
+      "filePath": "tests/integration/tunnel-connector.test.js",
+      "lineNumbers": "37-66"
+    },
+    {
+      "functionality": "integrationtests",
+      "description": "Let a real supervisor restart an isolated connector and remember its desired state",
+      "filePath": "tests/integration/tunnel-connector.test.js",
+      "lineNumbers": "67-118"
+    },
+    {
+      "functionality": "configuration",
+      "description": "Read the release identity and listener assigned by the controller",
+      "filePath": "sample-app/src/index.js",
+      "lineNumbers": "6-11"
+    },
+    {
+      "functionality": "databaseoperations",
+      "description": "Store an installation identity shared by successive releases",
+      "filePath": "sample-app/src/index.js",
+      "lineNumbers": "12-21"
+    },
+    {
+      "functionality": "apiendpoints",
+      "description": "Report readiness and the version currently serving requests",
+      "filePath": "sample-app/src/index.js",
+      "lineNumbers": "22-31"
+    },
+    {
+      "functionality": "businesslogic > lifecycle",
+      "description": "Drain active connections during process retirement",
+      "filePath": "sample-app/src/index.js",
+      "lineNumbers": "32-40"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Use Linux runit and a disposable user prefix to exercise the actual installed scripts",
+      "filePath": "tests/integration/termux.test.js",
+      "lineNumbers": "13-38"
+    },
+    {
+      "functionality": "validation",
+      "description": "Check operator-controlled registry fields before using paths, ports or timeouts",
+      "filePath": "src/config/load-config.js",
+      "lineNumbers": "6-15"
+    },
+    {
+      "functionality": "configuration",
+      "description": "Load the single application registry relative to its configuration file",
+      "filePath": "src/config/load-config.js",
+      "lineNumbers": "16-61"
+    },
+    {
+      "functionality": "errorhandling",
+      "description": "Separate client-facing errors from internal failures",
+      "filePath": "src/utils/errors.js",
+      "lineNumbers": "1-18"
+    },
+    {
+      "functionality": "validation > browser",
+      "description": "Restrict dashboard requests to the controller's loopback listener",
+      "filePath": "src/components/tunnel-dashboard.js",
+      "lineNumbers": "4-31"
+    },
+    {
+      "functionality": "components > tunnel",
+      "description": "Display the configured hostname and the action available for its connector",
+      "filePath": "src/components/tunnel-dashboard.js",
+      "lineNumbers": "32-36"
+    },
+    {
+      "functionality": "apiendpoints > tunnel",
+      "description": "Admit only bounded, authenticated same-origin form submissions",
+      "filePath": "src/components/tunnel-dashboard.js",
+      "lineNumbers": "81-130"
+    },
+    {
+      "functionality": "validation",
+      "description": "Limit request data to the registered deployment contract",
+      "filePath": "src/components/http.js",
+      "lineNumbers": "6-18"
+    },
+    {
+      "functionality": "apiendpoints",
+      "description": "Expose readiness and bearer-authenticated deployment operations on loopback",
+      "filePath": "src/components/http.js",
+      "lineNumbers": "19-48"
+    },
+    {
+      "functionality": "configuration > assets",
+      "description": "Resolve dashboard files within the installed public directory",
+      "filePath": "src/components/dashboard.js",
+      "lineNumbers": "4-7"
+    },
+    {
+      "functionality": "utilities > display",
+      "description": "Render untrusted database values as text and format elapsed time consistently",
+      "filePath": "src/components/dashboard.js",
+      "lineNumbers": "8-20"
+    },
+    {
+      "functionality": "components > history",
+      "description": "Show the verified release independently of the latest attempt",
+      "filePath": "src/components/dashboard.js",
+      "lineNumbers": "21-32"
+    },
+    {
+      "functionality": "components > overview",
+      "description": "Put application identity, current release and owner actions ahead of historical attempts",
+      "filePath": "src/components/dashboard.js",
+      "lineNumbers": "33-65"
+    },
+    {
+      "functionality": "apiendpoints > dashboard",
+      "description": "Serve the local release history and owner-operated tunnel controls",
+      "filePath": "src/components/dashboard.js",
+      "lineNumbers": "68-77"
+    },
+    {
+      "functionality": "testsetup",
+      "description": "Reserve an available loopback port and isolate each sample installation",
+      "filePath": "sample-app/tests/unit/api.test.js",
+      "lineNumbers": "12-22"
+    },
+    {
+      "functionality": "unittests > apiendpoints",
+      "description": "Verify the release contract using the installed app's Node entry point",
+      "filePath": "sample-app/tests/unit/api.test.js",
+      "lineNumbers": "23-68"
+    },
+    {
+      "functionality": "databaseoperations > history",
+      "description": "Keep the deployment queue, routing intent and verified release pointers in SQLite",
+      "filePath": "src/models/history.js",
+      "lineNumbers": "5-106"
+    },
+    {
+      "functionality": "configuration",
+      "description": "Build a minimal environment for trusted child processes",
+      "filePath": "src/services/runtime-command.js",
+      "lineNumbers": "6-10"
+    },
+    {
+      "functionality": "errorhandling",
+      "description": "Keep command failures concise and remove common credential formats",
+      "filePath": "src/services/runtime-command.js",
+      "lineNumbers": "20-31"
+    },
+    {
+      "functionality": "utilities > commands",
+      "description": "Bound execution time, retained output and the entire job process group",
+      "filePath": "src/services/runtime-command.js",
+      "lineNumbers": "32-66"
+    },
+    {
+      "functionality": "constants",
+      "description": "Fixed services under the instance's runsvdir",
+      "filePath": "src/services/runit.js",
+      "lineNumbers": "7-10"
+    },
+    {
+      "functionality": "configuration > scripts",
+      "description": "Quote each registered argument and use the native Termux shell",
+      "filePath": "src/services/runit.js",
+      "lineNumbers": "11-22"
+    },
+    {
+      "functionality": "businesslogic > supervision",
+      "description": "Install isolated services and persist runsv's desired state",
+      "filePath": "src/services/runit.js",
+      "lineNumbers": "36-58"
+    },
+    {
+      "functionality": "businesslogic > routing",
+      "description": "Signal the dedicated foreground master through its runsv",
+      "filePath": "src/services/runit.js",
+      "lineNumbers": "139-155"
+    },
+    {
+      "functionality": "businesslogic > releases",
+      "description": "Bind each stable slot to an exact immutable checkout",
+      "filePath": "src/services/runit.js",
+      "lineNumbers": "156-163"
+    },
+    {
+      "functionality": "validation",
+      "description": "Allow one DNS label beneath the domain the owner configured in Termux",
+      "filePath": "src/services/named-tunnels.js",
+      "lineNumbers": "12-26"
+    },
+    {
+      "functionality": "businesslogic > synchronization",
+      "description": "Serialize CLI setup and browser mutations across controller restarts",
+      "filePath": "src/services/named-tunnels.js",
+      "lineNumbers": "27-43"
+    },
+    {
+      "functionality": "businesslogic > tunnels",
+      "description": "Use owner-configured credentials and keep Cloudflare operations off normal deployment paths",
+      "filePath": "src/services/named-tunnels.js",
+      "lineNumbers": "44-143"
+    },
+    {
+      "functionality": "types",
+      "description": "A branch advance makes an automatic delivery obsolete",
+      "filePath": "src/services/deployments.js",
+      "lineNumbers": "3-5"
+    },
+    {
+      "functionality": "businesslogic > releases",
+      "description": "Serialize preparation, switching, recovery and retirement for one site",
+      "filePath": "src/services/deployments.js",
+      "lineNumbers": "6-57"
+    },
+    {
+      "functionality": "validation > processes",
+      "description": "Identify owned groups even if a PID was recycled or a launch was interrupted",
+      "filePath": "src/services/runtime-process.js",
+      "lineNumbers": "9-36"
+    },
+    {
+      "functionality": "businesslogic > lifecycle",
+      "description": "Run the entry point detached from the requesting controller",
+      "filePath": "src/services/runtime-process.js",
+      "lineNumbers": "57-75"
+    },
+    {
+      "functionality": "constants",
+      "description": "Only controller-created UUID names participate in retention",
+      "filePath": "src/services/runtime.js",
+      "lineNumbers": "10-13"
+    },
+    {
+      "functionality": "validation > paths",
+      "description": "Resolve registered application files strictly inside the release",
+      "filePath": "src/services/runtime.js",
+      "lineNumbers": "14-27"
+    },
+    {
+      "functionality": "businesslogic > runtime",
+      "description": "Initialize app-owned state and wrap the dedicated Nginx master",
+      "filePath": "src/services/runtime.js",
+      "lineNumbers": "28-44"
+    },
+    {
+      "functionality": "databaseoperations > source",
+      "description": "Read the configured branch directly from the trusted remote",
+      "filePath": "src/services/runtime.js",
+      "lineNumbers": "45-67"
+    },
+    {
+      "functionality": "businesslogic > releases",
+      "description": "Publish a private, fully installed checkout only after setup finishes",
+      "filePath": "src/services/runtime.js",
+      "lineNumbers": "74-108"
+    },
+    {
+      "functionality": "businesslogic > processes",
+      "description": "Give each release a known port and a stable external data directory",
+      "filePath": "src/services/runtime.js",
+      "lineNumbers": "109-129"
+    },
+    {
+      "functionality": "validation > routing",
+      "description": "Verify the candidate directly and the active release through a fresh site request",
+      "filePath": "src/services/runtime.js",
+      "lineNumbers": "130-138"
+    },
+    {
+      "functionality": "businesslogic > retention",
+      "description": "Reclaim completed checkouts and interrupted, unreferenced preparations",
+      "filePath": "src/services/runtime.js",
+      "lineNumbers": "139-151"
+    },
+    {
+      "functionality": "constants",
+      "description": "The reserved probe name fits a 32-byte Nginx server-name hash bucket on ARM64",
+      "filePath": "src/services/runtime-nginx.js",
+      "lineNumbers": "9-13"
+    },
+    {
+      "functionality": "databaseoperations > files",
+      "description": "Publish complete files and sync the directory entry",
+      "filePath": "src/services/runtime-nginx.js",
+      "lineNumbers": "14-27"
+    },
+    {
+      "functionality": "validation > health",
+      "description": "Probe on a new connection and limit the body and total elapsed time",
+      "filePath": "src/services/runtime-nginx.js",
+      "lineNumbers": "28-81"
+    },
+    {
+      "functionality": "validation > handoff",
+      "description": "Keep one acknowledged connection idle on the current worker until Nginx retires it",
+      "filePath": "src/services/runtime-nginx.js",
+      "lineNumbers": "92-111"
+    },
+    {
+      "functionality": "configuration > nginx",
+      "description": "Keep the master, temp files and configuration inside the application prefix",
+      "filePath": "src/services/runtime-nginx.js",
+      "lineNumbers": "114-201"
+    },
+    {
+      "functionality": "configuration > git",
+      "description": "Restrict network Git operations to the registered GitHub deploy key and pinned host",
+      "filePath": "src/services/source-ssh.js",
+      "lineNumbers": "1-11"
+    },
+    {
+      "functionality": "businesslogic > preparation",
+      "description": "Reap this build group if its controller exits before the job finishes",
+      "filePath": "src/services/runtime-job.js",
+      "lineNumbers": "3-16"
+    },
+    {
+      "functionality": "constants",
+      "description": "Own one connector under the site's private runsvdir",
+      "filePath": "src/services/tunnel-connector.js",
+      "lineNumbers": "12-17"
+    },
+    {
+      "functionality": "validation",
+      "description": "Accept only a named tunnel and its owner-private credentials",
+      "filePath": "src/services/tunnel-connector.js",
+      "lineNumbers": "18-44"
+    },
+    {
+      "functionality": "configuration",
+      "description": "The only route targets website Nginx; all unmatched hosts receive 404",
+      "filePath": "src/services/tunnel-connector.js",
+      "lineNumbers": "45-67"
+    },
+    {
+      "functionality": "validation > supervision",
+      "description": "Confirm the exact selected connector when the start acknowledgement is lost",
+      "filePath": "src/services/tunnel-connector.js",
+      "lineNumbers": "68-91"
+    },
+    {
+      "functionality": "businesslogic > supervision",
+      "description": "Serialize operator changes and preserve the selected service across reboots",
+      "filePath": "src/services/tunnel-connector.js",
+      "lineNumbers": "96-131"
+    },
+    {
+      "functionality": "validation",
+      "description": "Constrain provider requests to one name, one hostname and owner-private files",
+      "filePath": "src/services/tunnel-provider.js",
+      "lineNumbers": "10-57"
+    },
+    {
+      "functionality": "authorization",
+      "description": "Verify the certificate zone before the CLI can create anything in it",
+      "filePath": "src/services/tunnel-provider.js",
+      "lineNumbers": "58-82"
+    },
+    {
+      "functionality": "utilities > cloudflared",
+      "description": "Keep provider output private and ignore operator CLI config and environment flags",
+      "filePath": "src/services/tunnel-provider.js",
+      "lineNumbers": "83-106"
+    },
+    {
+      "functionality": "validation > routing",
+      "description": "Independently verify an ambiguous DNS acknowledgement using the account's records",
+      "filePath": "src/services/tunnel-provider.js",
+      "lineNumbers": "115-138"
+    },
+    {
+      "functionality": "businesslogic > provisioning",
+      "description": "Resume from local credentials, and only add a route without DNS overwrite",
+      "filePath": "src/services/tunnel-provider.js",
+      "lineNumbers": "139-160"
+    }
+  ]
+}

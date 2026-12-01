@@ -1,0 +1,1148 @@
+{
+  "version": "1.3.0",
+  "totalFunctionalities": 115,
+  "functionalities": {
+    "configuration > theme": {
+      "level": 2,
+      "parent": "configuration",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "css"
+      ]
+    },
+    "configuration": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "configuration > assets",
+        "configuration > git",
+        "configuration > management",
+        "configuration > nginx",
+        "configuration > scripts",
+        "configuration > services",
+        "configuration > startup",
+        "configuration > theme"
+      ],
+      "groupCount": 6,
+      "fileTypes": [
+        "js",
+        "yml"
+      ]
+    },
+    "components > navigation": {
+      "level": 2,
+      "parent": "components",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "css"
+      ]
+    },
+    "components": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "components > history",
+        "components > navigation",
+        "components > operations",
+        "components > overview",
+        "components > responsive",
+        "components > route",
+        "components > tunnel"
+      ],
+      "groupCount": 0,
+      "fileTypes": []
+    },
+    "components > route": {
+      "level": 2,
+      "parent": "components",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "css"
+      ]
+    },
+    "components > operations": {
+      "level": 2,
+      "parent": "components",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "css"
+      ]
+    },
+    "components > history": {
+      "level": 2,
+      "parent": "components",
+      "children": [],
+      "groupCount": 2,
+      "fileTypes": [
+        "css",
+        "js"
+      ]
+    },
+    "components > responsive": {
+      "level": 2,
+      "parent": "components",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "css"
+      ]
+    },
+    "validation > build": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "validation > browser",
+        "validation > build",
+        "validation > checkout",
+        "validation > handoff",
+        "validation > health",
+        "validation > lifecycle",
+        "validation > networking",
+        "validation > paths",
+        "validation > platform",
+        "validation > processes",
+        "validation > registry",
+        "validation > routing",
+        "validation > storage",
+        "validation > supervision"
+      ],
+      "groupCount": 6,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > checkout": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > tests": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "businesslogic > deployment",
+        "businesslogic > installation",
+        "businesslogic > lifecycle",
+        "businesslogic > preparation",
+        "businesslogic > processes",
+        "businesslogic > provisioning",
+        "businesslogic > releases",
+        "businesslogic > retention",
+        "businesslogic > rollback",
+        "businesslogic > routing",
+        "businesslogic > runtime",
+        "businesslogic > smoke",
+        "businesslogic > supervision",
+        "businesslogic > synchronization",
+        "businesslogic > tests",
+        "businesslogic > tunnels"
+      ],
+      "groupCount": 0,
+      "fileTypes": []
+    },
+    "apiendpoints > controller": {
+      "level": 2,
+      "parent": "apiendpoints",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "apiendpoints": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "apiendpoints > cli",
+        "apiendpoints > controller",
+        "apiendpoints > dashboard",
+        "apiendpoints > tunnel"
+      ],
+      "groupCount": 2,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > smoke": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > deployment": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "errorhandling": {
+      "level": 1,
+      "parent": null,
+      "children": [],
+      "groupCount": 3,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > installation": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "unittests > apiendpoints",
+        "unittests > commands",
+        "unittests > controls",
+        "unittests > gitconfiguration",
+        "unittests > installation",
+        "unittests > management",
+        "unittests > platform",
+        "unittests > provisioning",
+        "unittests > readiness",
+        "unittests > recovery",
+        "unittests > services",
+        "unittests > source",
+        "unittests > status"
+      ],
+      "groupCount": 2,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "constants": {
+      "level": 1,
+      "parent": null,
+      "children": [],
+      "groupCount": 5,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > registry": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > lifecycle": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "apiendpoints > cli": {
+      "level": 2,
+      "parent": "apiendpoints",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "configuration > services": {
+      "level": 2,
+      "parent": "configuration",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > installation": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > lifecycle": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 3,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > platform": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > storage": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > networking": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "testsetup": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "testsetup > repository",
+        "testsetup > transport"
+      ],
+      "groupCount": 14,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > reconciliation": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "edgecases > credentials",
+        "edgecases > delivery",
+        "edgecases > feedback",
+        "edgecases > health",
+        "edgecases > origin",
+        "edgecases > ownership",
+        "edgecases > reconciliation",
+        "edgecases > recovery",
+        "edgecases > requests",
+        "edgecases > restart",
+        "edgecases > startup",
+        "edgecases > supervision",
+        "edgecases > validation",
+        "edgecases > verification"
+      ],
+      "groupCount": 2,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > status": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "testhelpers": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "testhelpers > android",
+        "testhelpers > deployments",
+        "testhelpers > http",
+        "testhelpers > lifecycle"
+      ],
+      "groupCount": 5,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > management": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > validation": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > readiness": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > provisioning": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > ownership": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 2,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > controls": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > feedback": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > origin": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > requests": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > platform": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > credentials": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > gitconfiguration": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > commands": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > recovery": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > source": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > health": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > recovery": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > services": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > deployment": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "integrationtests > android",
+        "integrationtests > checkout",
+        "integrationtests > deliveryordering",
+        "integrationtests > deployment",
+        "integrationtests > deployments",
+        "integrationtests > healthfailure",
+        "integrationtests > ownership",
+        "integrationtests > phoneci",
+        "integrationtests > privatesource",
+        "integrationtests > recovery",
+        "integrationtests > rollback"
+      ],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > healthfailure": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > startup": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > deliveryordering": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > rollback": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > verification": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > restart": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > phoneci": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > checkout": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "testhelpers > http": {
+      "level": 2,
+      "parent": "testhelpers",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > delivery": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "testhelpers > android": {
+      "level": 2,
+      "parent": "testhelpers",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > android": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > recovery": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "testsetup > repository": {
+      "level": 2,
+      "parent": "testsetup",
+      "children": [],
+      "groupCount": 2,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "testhelpers > lifecycle": {
+      "level": 2,
+      "parent": "testhelpers",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "testhelpers > deployments": {
+      "level": 2,
+      "parent": "testhelpers",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > ownership": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > deployments": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "edgecases > supervision": {
+      "level": 2,
+      "parent": "edgecases",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "integrationtests > privatesource": {
+      "level": 2,
+      "parent": "integrationtests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "testsetup > transport": {
+      "level": 2,
+      "parent": "testsetup",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "configuration > management": {
+      "level": 2,
+      "parent": "configuration",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > rollback": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "configuration > startup": {
+      "level": 2,
+      "parent": "configuration",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "databaseoperations": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "databaseoperations > files",
+        "databaseoperations > history",
+        "databaseoperations > source"
+      ],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > browser": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "components > tunnel": {
+      "level": 2,
+      "parent": "components",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "apiendpoints > tunnel": {
+      "level": 2,
+      "parent": "apiendpoints",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "configuration > assets": {
+      "level": 2,
+      "parent": "configuration",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "utilities > display": {
+      "level": 2,
+      "parent": "utilities",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "utilities": {
+      "level": 1,
+      "parent": null,
+      "children": [
+        "utilities > cloudflared",
+        "utilities > commands",
+        "utilities > display"
+      ],
+      "groupCount": 0,
+      "fileTypes": []
+    },
+    "components > overview": {
+      "level": 2,
+      "parent": "components",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "apiendpoints > dashboard": {
+      "level": 2,
+      "parent": "apiendpoints",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "unittests > apiendpoints": {
+      "level": 2,
+      "parent": "unittests",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "databaseoperations > history": {
+      "level": 2,
+      "parent": "databaseoperations",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "utilities > commands": {
+      "level": 2,
+      "parent": "utilities",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "configuration > scripts": {
+      "level": 2,
+      "parent": "configuration",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > supervision": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 2,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > routing": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > releases": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 3,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > synchronization": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > tunnels": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "types": {
+      "level": 1,
+      "parent": null,
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > processes": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > paths": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > runtime": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "databaseoperations > source": {
+      "level": 2,
+      "parent": "databaseoperations",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > processes": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > routing": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 2,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > retention": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "databaseoperations > files": {
+      "level": 2,
+      "parent": "databaseoperations",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > health": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > handoff": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "configuration > nginx": {
+      "level": 2,
+      "parent": "configuration",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "configuration > git": {
+      "level": 2,
+      "parent": "configuration",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > preparation": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "validation > supervision": {
+      "level": 2,
+      "parent": "validation",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "authorization": {
+      "level": 1,
+      "parent": null,
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "utilities > cloudflared": {
+      "level": 2,
+      "parent": "utilities",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    },
+    "businesslogic > provisioning": {
+      "level": 2,
+      "parent": "businesslogic",
+      "children": [],
+      "groupCount": 1,
+      "fileTypes": [
+        "js"
+      ]
+    }
+  }
+}
